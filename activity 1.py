@@ -1,0 +1,10 @@
+a=7
+b='hi'
+c=1.333333333333333
+d='1'
+e=True
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+print(type(e))
